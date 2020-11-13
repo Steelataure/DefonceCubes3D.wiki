@@ -1,0 +1,1 @@
+![Visualisation du jeu](https://ibb.co/WpT6KdS)
